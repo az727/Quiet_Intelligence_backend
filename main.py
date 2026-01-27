@@ -354,7 +354,7 @@ async def analyze_document(file: UploadFile = File(...)):
         raise HTTPException(status_code=400, detail="Empty file uploaded")
     
     # Check file size (limit to 50MB)
-    MAX_FILE_SIZE = 50 * 1024 * 1024  # 50MB
+    MAX_FILE_SIZE = 200 * 1024 * 1024  # 50MB
     if len(content) > MAX_FILE_SIZE:
         raise HTTPException(
             status_code=400,
